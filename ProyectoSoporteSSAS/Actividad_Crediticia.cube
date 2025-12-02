@@ -1,4 +1,4 @@
-﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="5f0db31f-8114-41cd-b80d-d67e80e8b436" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="8b48969b-a8f8-4482-9d35-1f2047a1f8b1" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
   <ID>Actividad_Crediticia</ID>
   <Name>Actividad_Crediticia</Name>
   <CreatedTimestamp>0001-01-01T04:00:00Z</CreatedTimestamp>
@@ -218,104 +218,113 @@
   <LastProcessed>0001-01-01T04:00:00Z</LastProcessed>
   <State>Unprocessed</State>
   <Dimensions>
-    <Dimension dwd:design-time-name="e5dd18ad-e01b-407b-9e31-e1accd34e5cd">
+    <Dimension dwd:design-time-name="1e179a4e-6bc8-4fa1-ba45-0ebebcbe6d14">
       <ID>Dim Cliente</ID>
       <Name>Dim Cliente</Name>
       <DimensionID>Dim Cliente</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="b4b01435-3ca2-4d76-8356-fa78862f7441">
+        <Attribute dwd:design-time-name="3252e520-4e15-4aa7-827f-dc47e2b69db3">
           <AttributeID>Id Cliente</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="73075bf4-9210-4b1c-911a-2f1a5003edf9">
+        <Attribute dwd:design-time-name="5a6e9de0-7f63-4daa-99e5-3209aea28350">
           <AttributeID>Tipo Cliente</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="7708fc45-b37e-4856-b726-b43c59e0ee7a">
+        <Attribute dwd:design-time-name="8d557846-0566-4328-9c9e-89f13e0047d5">
           <AttributeID>Estado KYC</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="d3516491-b94c-453f-bd56-6ede91ff9b8b">
+        <Attribute dwd:design-time-name="16b7d353-8d08-4416-8880-7bbf3eec144c">
           <AttributeID>Grado Riesgo BK</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="fb13de4f-e527-447c-9022-0bc608ac0f53">
+          <AttributeID>Genero</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="fda13c93-a0f6-4df1-b4b9-83fd39a1a718">
+          <AttributeID>Edad</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ab85b070-d3e0-410f-95b5-d660a6e1eb65">
+          <AttributeID>Rango Edad</AttributeID>
         </Attribute>
       </Attributes>
     </Dimension>
-    <Dimension dwd:design-time-name="2242eaa7-119d-4241-a722-36a36500b8db">
+    <Dimension dwd:design-time-name="b9fcf621-5cc8-4d79-8408-8dca2cfdb43a">
       <ID>Dim Tiempo</ID>
       <Name>Dim Tiempo</Name>
       <DimensionID>Dim Tiempo</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="41372850-3d37-415e-b409-b7fd44eb927b">
+        <Attribute dwd:design-time-name="11b5e2cb-e469-4cbf-a23f-9810afe164f7">
           <AttributeID>Id Tiempo</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="90f12772-5ed3-489e-8788-84310836f064">
+        <Attribute dwd:design-time-name="64d1015f-220c-4502-bdf0-99868c43f431">
           <AttributeID>Anio</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="7c055187-2100-4390-846f-ebca3ffb5877">
+        <Attribute dwd:design-time-name="e75f1bf5-7f80-468b-b192-2e8523fec9ae">
           <AttributeID>Trimestre</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="ba8d6b3d-b14b-4354-b495-e80e35a4d76f">
+        <Attribute dwd:design-time-name="dfc06169-830d-426a-8c99-4dc74a8934a6">
           <AttributeID>Mes</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="64856b81-d6c6-40d2-abd0-0c09a3f2423e">
+        <Attribute dwd:design-time-name="308c1544-6768-4a9a-a03c-de3904a90ad3">
           <AttributeID>Dia</AttributeID>
         </Attribute>
       </Attributes>
     </Dimension>
-    <Dimension dwd:design-time-name="53054084-1c93-4b9d-ba13-d369e24bfed8">
+    <Dimension dwd:design-time-name="31d616fd-4296-4a36-a249-2882a2d21798">
       <ID>Dim Ubicacion</ID>
       <Name>Dim Ubicacion</Name>
       <DimensionID>Dim Ubicacion</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="f45a01f5-bfe9-4e27-89e9-8ce77f4a616d">
+        <Attribute dwd:design-time-name="ae790695-8270-4165-9c91-7c7abba68028">
           <AttributeID>Id Sucursal</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="c0c34c7f-3ea3-4c91-b25f-fdb4c759b2f2">
+        <Attribute dwd:design-time-name="751b7805-f5d2-4982-a3d1-6ae9df73a1bd">
           <AttributeID>Nombre</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="09eb9686-9382-448e-a348-406cf1fffd09">
+        <Attribute dwd:design-time-name="e437adf5-e64f-4871-839c-d36c74119b31">
           <AttributeID>Ciudad</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="7bc30f27-e9a4-46ef-8200-35a18fd640f8">
+        <Attribute dwd:design-time-name="7879b90f-2dc4-43fe-b626-fa89244451ae">
           <AttributeID>Region</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="74becc12-f1e8-4c67-8e2a-877089b032a3">
+        <Attribute dwd:design-time-name="7432d308-f912-4990-bba7-2c7389e0ac4e">
           <AttributeID>Pais</AttributeID>
         </Attribute>
       </Attributes>
     </Dimension>
-    <Dimension dwd:design-time-name="fd3667f8-d42a-4b00-84d2-d8e2c21ce7f9">
+    <Dimension dwd:design-time-name="d60346c3-2fb0-402c-8498-1fb071dce39d">
       <ID>Dim Tipo Prestamo</ID>
       <Name>Dim Tipo Prestamo</Name>
       <DimensionID>Dim Tipo Prestamo</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="7c0a251f-40e8-402a-9c85-8976b9894822">
+        <Attribute dwd:design-time-name="bb454f3d-58af-4f1b-98e4-c4597074891e">
           <AttributeID>Id Tipo Prestamo</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="5a43db3e-f92e-4727-85ff-e11c06862984">
+        <Attribute dwd:design-time-name="f096e837-5418-4301-8720-f8e78e9cded3">
           <AttributeID>Nombre</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="acfe7ba9-f729-4e36-b56e-a1cb3541b0ae">
+        <Attribute dwd:design-time-name="004b3735-1e76-4a19-9c3a-cc92d050f878">
           <AttributeID>Tipo Amortizacion</AttributeID>
         </Attribute>
       </Attributes>
     </Dimension>
-    <Dimension dwd:design-time-name="cd95a805-20c7-4753-91a0-5b86aa619eee">
+    <Dimension dwd:design-time-name="88517363-3a76-4835-ba59-30df670c2ade">
       <ID>Dim Moneda</ID>
       <Name>Dim Moneda</Name>
       <DimensionID>Dim Moneda</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="4d65de61-0204-48ea-ab0c-8676dc6f9d0b">
+        <Attribute dwd:design-time-name="dde17ea4-34c2-4f98-845b-54765856659b">
           <AttributeID>Id Moneda</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="bf426ed6-753f-417c-87c1-c00ba5b36f04">
+        <Attribute dwd:design-time-name="c808395c-d3f1-40d7-88ed-ac2fa209d4b0">
           <AttributeID>Codigo</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="b527d5bc-45f4-4f18-a70d-021aec3d69f6">
+        <Attribute dwd:design-time-name="999e59a2-7824-4fb6-9157-8804b0f5a9a5">
           <AttributeID>Nombre</AttributeID>
         </Attribute>
       </Attributes>
     </Dimension>
   </Dimensions>
   <MeasureGroups>
-    <MeasureGroup dwd:design-time-name="0ecaef26-2b9c-4e8f-8720-620d523dce53">
+    <MeasureGroup dwd:design-time-name="8942d9f2-2886-4371-81fe-439b7653ea9e">
       <ID>Fact Actividad Crediticia</ID>
       <Name>Fact Actividad Crediticia</Name>
       <CreatedTimestamp>0001-01-01T04:00:00Z</CreatedTimestamp>
@@ -323,36 +332,36 @@
       <LastProcessed>0001-01-01T04:00:00Z</LastProcessed>
       <State>Unprocessed</State>
       <Measures>
-        <Measure dwd:design-time-name="838d6b4b-4a2e-41a9-8b0e-e95909e74f6b">
+        <Measure dwd:design-time-name="c3bf33ec-4708-4dc7-bb41-18f02475cecc">
           <ID>Monto Prestamo</ID>
           <Name>Monto Prestamo</Name>
-          <Source dwd:design-time-name="181e6f1a-5310-40ff-a01e-6f018b7ea7f4">
+          <Source dwd:design-time-name="e8d954a4-3c93-45d9-bdf7-916ff0f47787">
             <DataType>Double</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="867775d1-34b4-43f4-8310-ee175542a46f">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="7b9e26b3-fd34-4b53-b7a7-56a82d053d2f">
               <TableID>dbo_factActividad_Crediticia</TableID>
               <ColumnID>MontoPrestamo</ColumnID>
             </Source>
           </Source>
         </Measure>
-        <Measure dwd:design-time-name="062610d7-b251-4a79-8a48-2fe1f1782a9b">
+        <Measure dwd:design-time-name="3a74ed8c-db66-4464-9b52-4b39e43f2f7f">
           <ID>Prestamo Count</ID>
           <Name>Prestamo Count</Name>
-          <Source dwd:design-time-name="902f194a-a601-460b-9a0e-7fd11d69601a">
+          <Source dwd:design-time-name="1e06fcba-eb97-407c-a6db-4d3c08363314">
             <DataType>Integer</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="72bc4360-d589-459b-b51a-2ac3fe1f09e4">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="0560a884-53e2-46f1-8639-2a5dedba5006">
               <TableID>dbo_factActividad_Crediticia</TableID>
               <ColumnID>PrestamoCount</ColumnID>
             </Source>
           </Source>
         </Measure>
-        <Measure dwd:design-time-name="0b711870-dc14-4aff-9a65-f1e5a6d64485">
+        <Measure dwd:design-time-name="43389e8f-0dd9-4b5a-bf14-d9c13cd7640e">
           <ID>Fact Actividad Crediticia Count</ID>
           <Name>Fact Actividad Crediticia Count</Name>
           <AggregateFunction>Count</AggregateFunction>
-          <Source dwd:design-time-name="ca13124a-bf0d-4946-97be-090ca55cb0b3">
+          <Source dwd:design-time-name="82c9652c-582d-42ee-b231-b3001969a3d3">
             <DataType>Integer</DataType>
             <DataSize>4</DataSize>
-            <Source xsi:type="RowBinding" dwd:design-time-name="367198c2-1998-43d2-afd7-95f54d96056b">
+            <Source xsi:type="RowBinding" dwd:design-time-name="2cbade6a-2a06-4c73-b4c1-22093703c8b5">
               <TableID>dbo_factActividad_Crediticia</TableID>
             </Source>
           </Source>
@@ -361,15 +370,15 @@
       <StorageMode>Molap</StorageMode>
       <ProcessingMode>Regular</ProcessingMode>
       <Dimensions>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="03611012-ab6b-489e-bd8b-a6df27c3cd47">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="5a92cb6e-666c-44e6-8a9b-eac3ec36087c">
           <CubeDimensionID>Dim Cliente</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="5f79e59e-789a-429a-bd21-d38a080e161c">
+            <Attribute dwd:design-time-name="3eede576-69cb-4abf-be7c-a53c3db73ee2">
               <AttributeID>Id Cliente</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="4085a02d-fd04-49b1-946a-ee5b2fd11bb4">
+                <KeyColumn dwd:design-time-name="c059993d-812b-4572-9bd9-ff55896a6931">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="f80e47f3-4065-4070-afe4-e0a62573d4f8">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="5edf0eae-bf08-4d40-8171-d4e896851e3b">
                     <TableID>dbo_factActividad_Crediticia</TableID>
                     <ColumnID>idCliente</ColumnID>
                   </Source>
@@ -379,16 +388,16 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="8765f858-c5ac-4bfd-bcb3-4265b6ff646d">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="94fe0283-d944-4d52-b85e-588e95365374">
           <CubeDimensionID>Dim Tiempo</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="282dd6ab-35de-417a-ae7d-1ad0e34fae35">
+            <Attribute dwd:design-time-name="f87c1ded-1c77-4b3f-b43f-f1c2af06a849">
               <AttributeID>Id Tiempo</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="eeed1758-83d7-4caa-a252-668d8147ce13">
+                <KeyColumn dwd:design-time-name="0b07d148-bb96-4372-88dd-1747b72834c2">
                   <DataType>WChar</DataType>
                   <DataSize>10</DataSize>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="06f2b673-71c4-46cf-9c5a-f42c75d1da71">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="39c4a597-be87-4a73-8c03-636a88a8ea18">
                     <TableID>dbo_factActividad_Crediticia</TableID>
                     <ColumnID>idTiempo</ColumnID>
                   </Source>
@@ -398,15 +407,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="968b28d4-63a5-4bb2-80c1-f6faf8267deb">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="4257ce53-d0ac-4086-8f53-f79dbfd04e50">
           <CubeDimensionID>Dim Ubicacion</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="1109f705-744b-474d-b6d5-dd08da44c098">
+            <Attribute dwd:design-time-name="f3741c9a-7ff8-4298-b4ab-7afeb3581a4d">
               <AttributeID>Id Sucursal</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="3c195d43-f816-41f8-acab-f7a74bb2e8af">
+                <KeyColumn dwd:design-time-name="20e1fde0-4d19-4092-99ca-befcc2bb68f0">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="fd766272-db33-4c83-b160-adc9d9133a1e">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="b750ee5b-93b1-46e9-81fc-2a39c4b49a34">
                     <TableID>dbo_factActividad_Crediticia</TableID>
                     <ColumnID>idSucursal</ColumnID>
                   </Source>
@@ -416,15 +425,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="eed7c573-1fff-4ccf-b88b-d542fe13d05f">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="4629138e-81d5-4b9e-b909-f512403cc093">
           <CubeDimensionID>Dim Tipo Prestamo</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="4e828336-a459-4db7-95a1-fff2e187e57b">
+            <Attribute dwd:design-time-name="da38efe7-5fe0-46ce-808d-b4402e73e553">
               <AttributeID>Id Tipo Prestamo</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="2911c289-9e3c-4346-844e-a51129a699f5">
+                <KeyColumn dwd:design-time-name="43b3c616-6a64-4edc-85ce-d85cf3465166">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="23753273-b73c-448f-b512-07d9b3c8e7ac">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="49544b1c-1113-420d-ab37-d844ec3d007a">
                     <TableID>dbo_factActividad_Crediticia</TableID>
                     <ColumnID>idTipo_Prestamo</ColumnID>
                   </Source>
@@ -434,15 +443,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="a3100f2a-4e06-4345-9a13-65466f8d6cd8">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="6a675208-3a0f-45a3-954d-5d1ee2a4d8b6">
           <CubeDimensionID>Dim Moneda</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="6d0603bd-36c3-46dc-828c-339f163dfe5a">
+            <Attribute dwd:design-time-name="6fe4d763-9691-467f-976b-084a9a6b0d92">
               <AttributeID>Id Moneda</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="c35894cc-2b5a-46cc-8968-01382169ff90">
+                <KeyColumn dwd:design-time-name="1c0395b5-af49-4c5a-86db-40a451d5b9c3">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="66d0b38c-04ec-48fa-81fc-01d4044be4d2">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="741aab17-c0af-449f-9e79-51b29bdf09b8">
                     <TableID>dbo_factActividad_Crediticia</TableID>
                     <ColumnID>idMoneda</ColumnID>
                   </Source>
@@ -456,11 +465,11 @@
       <Partitions />
     </MeasureGroup>
   </MeasureGroups>
-  <Source dwd:design-time-name="dd73305a-b716-41a5-a367-d7aaabf37e22">
+  <Source dwd:design-time-name="c8577913-ef4b-458a-9c08-7f431575c570">
     <DataSourceViewID>Banco DW</DataSourceViewID>
   </Source>
   <MdxScripts>
-    <MdxScript dwd:design-time-name="56c752b8-bf1a-4890-aa43-5d0ad7859e27">
+    <MdxScript dwd:design-time-name="09534439-aa11-4966-8bcb-d823794dd8df">
       <ID>MdxScript</ID>
       <Name>MdxScript</Name>
       <CreatedTimestamp>0001-01-01T04:00:00Z</CreatedTimestamp>

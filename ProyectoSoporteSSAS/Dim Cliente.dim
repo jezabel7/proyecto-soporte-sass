@@ -1,4 +1,4 @@
-﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="b784f996-bdaa-47c9-904c-e931cb5ddd59" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="e663d1af-e2ad-4661-a27e-8c6dcc80641c" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
   <ID>Dim Cliente</ID>
   <Name>Dim Cliente</Name>
   <CreatedTimestamp>0001-01-01T04:00:00Z</CreatedTimestamp>
@@ -8,9 +8,9 @@
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
       <Value>
         <dds xmlns="">
-          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2017" scrolltop="-4776" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="7355" y="13547" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2017" scrolltop="-4776" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="5080" y="14203" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
             <font>
-              <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+              <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
             </font>
             <mouseicon>
               <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
@@ -19,7 +19,7 @@
           <layoutmanager>
             <ddsxmlobj />
           </layoutmanager>
-          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dimCliente" left="20" top="0" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="3731" height="3995" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dimCliente" left="-2266" top="-4001" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="3731" height="3995" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
             <control>
               <ddsxmlobjectstreaminitwrapper binary="000e0000930e00009b0f0000" />
             </control>
@@ -55,11 +55,11 @@
     </Annotation>
     <Annotation>
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
-      <Value>20</Value>
+      <Value>-2266</Value>
     </Annotation>
     <Annotation>
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
-      <Value>0</Value>
+      <Value>-4001</Value>
     </Annotation>
     <Annotation>
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
@@ -85,55 +85,67 @@
   </Annotations>
   <LastProcessed>0001-01-01T04:00:00Z</LastProcessed>
   <State>Unprocessed</State>
-  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="f565e4d0-7148-4e78-b991-84d7459e3f09">
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="50d9d08d-79f9-444a-9da4-f518789013f5">
     <DataSourceViewID>Banco DW</DataSourceViewID>
   </Source>
-  <ErrorConfiguration dwd:design-time-name="384f18b5-e949-4048-be3f-3bff7a24ad8f">
+  <ErrorConfiguration dwd:design-time-name="77a8b51f-f046-4370-af99-97331a2ffb55">
     <KeyNotFound>ReportAndStop</KeyNotFound>
     <KeyDuplicate>ReportAndStop</KeyDuplicate>
     <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
   </ErrorConfiguration>
   <CurrentStorageMode>Molap</CurrentStorageMode>
   <Attributes>
-    <Attribute dwd:design-time-name="cb276591-7bc5-4cd2-9e8e-af0403dab73d">
+    <Attribute dwd:design-time-name="b881a41c-6ac7-47d9-ab84-e1378cdbc462">
       <ID>Id Cliente</ID>
       <Name>Id Cliente</Name>
       <Usage>Key</Usage>
       <KeyColumns>
-        <KeyColumn dwd:design-time-name="2c191cab-fc8c-41e2-b01e-978311168407">
+        <KeyColumn dwd:design-time-name="980a8a15-8034-4d16-8bf8-a039e32306cd">
           <DataType>Integer</DataType>
-          <Source xsi:type="ColumnBinding" dwd:design-time-name="a354b536-e623-43fb-98f2-4f0cfe08489e">
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="18fffa7d-bed1-4430-b35a-47fec8eb7346">
             <TableID>dbo_dimCliente</TableID>
             <ColumnID>idCliente</ColumnID>
           </Source>
         </KeyColumn>
       </KeyColumns>
       <AttributeRelationships>
-        <AttributeRelationship dwd:design-time-name="5de14223-b621-4ecc-907d-b22e1e394be9">
+        <AttributeRelationship dwd:design-time-name="861510d0-aa01-4195-a7f5-0aba6557b1ef">
           <AttributeID>Tipo Cliente</AttributeID>
           <Name>Tipo Cliente</Name>
         </AttributeRelationship>
-        <AttributeRelationship dwd:design-time-name="93c0f64e-24a0-4682-bab5-06bbbc3a8d5c">
+        <AttributeRelationship dwd:design-time-name="a60feba8-13bf-459f-9367-e392b3d36621">
           <AttributeID>Estado KYC</AttributeID>
           <Name>Estado KYC</Name>
         </AttributeRelationship>
-        <AttributeRelationship dwd:design-time-name="a560263a-cd63-4fec-b137-711302c854c0">
+        <AttributeRelationship dwd:design-time-name="75a0a68e-9bb6-4510-96d1-09b788120fe5">
           <AttributeID>Grado Riesgo BK</AttributeID>
           <Name>Grado Riesgo BK</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="dfabc030-d5c6-4516-b6b4-0bd4a9069cc7">
+          <AttributeID>Genero</AttributeID>
+          <Name>Genero</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="527ab85a-cb31-46ba-8665-e2636aef2196">
+          <AttributeID>Edad</AttributeID>
+          <Name>Edad</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="a0a632f8-b90f-4a4c-89f9-5cbeb53ffe9e">
+          <AttributeID>Rango Edad</AttributeID>
+          <Name>Rango Edad</Name>
         </AttributeRelationship>
       </AttributeRelationships>
       <OrderBy>Key</OrderBy>
       <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
       <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
     </Attribute>
-    <Attribute dwd:design-time-name="4c3ea5c3-48d7-4d2a-85dd-27850d969524">
+    <Attribute dwd:design-time-name="c5839cd2-adaf-48b0-9f3a-51e41669c8ce">
       <ID>Tipo Cliente</ID>
       <Name>Tipo Cliente</Name>
       <KeyColumns>
-        <KeyColumn dwd:design-time-name="7a4a9037-17e9-4b87-b3dd-f075db475c42">
+        <KeyColumn dwd:design-time-name="2174f620-05cf-4853-9096-68700005e508">
           <DataType>WChar</DataType>
           <DataSize>16</DataSize>
-          <Source xsi:type="ColumnBinding" dwd:design-time-name="1cbc8db7-36ab-46e2-9823-60af17dc9a0a">
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="96e8d4d1-8a0d-48ae-a752-9ee4795d1848">
             <TableID>dbo_dimCliente</TableID>
             <ColumnID>TipoCliente</ColumnID>
           </Source>
@@ -142,14 +154,14 @@
       <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
       <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
     </Attribute>
-    <Attribute dwd:design-time-name="225054fd-db18-40c9-951e-3bc5ee129b54">
+    <Attribute dwd:design-time-name="7bf0f08e-1cc4-444a-950e-72a6df2bb40d">
       <ID>Estado KYC</ID>
       <Name>Estado KYC</Name>
       <KeyColumns>
-        <KeyColumn dwd:design-time-name="508a32d8-18a5-44a8-ae0a-00967517340e">
+        <KeyColumn dwd:design-time-name="ede317bc-f32b-46a6-a01b-f6f8f295a7fd">
           <DataType>WChar</DataType>
           <DataSize>16</DataSize>
-          <Source xsi:type="ColumnBinding" dwd:design-time-name="e14b7b70-916b-46ac-a519-e5a496e4f1c4">
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="a6be0c43-eee9-4906-a71c-c9de6668125a">
             <TableID>dbo_dimCliente</TableID>
             <ColumnID>EstadoKYC</ColumnID>
           </Source>
@@ -158,15 +170,62 @@
       <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
       <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
     </Attribute>
-    <Attribute dwd:design-time-name="00dcf7e3-c353-403e-8ce7-296c19123d8e">
+    <Attribute dwd:design-time-name="3cbc0de2-5c2e-48e2-8b7b-3f635063359a">
       <ID>Grado Riesgo BK</ID>
       <Name>Grado Riesgo BK</Name>
       <KeyColumns>
-        <KeyColumn dwd:design-time-name="9f7aaf17-bca3-482c-b544-09597a2f11e0">
+        <KeyColumn dwd:design-time-name="b2cd9b00-9093-43c9-a48b-91ac65b60fb0">
           <DataType>BigInt</DataType>
-          <Source xsi:type="ColumnBinding" dwd:design-time-name="8795653c-436d-4ba7-b606-51081552c574">
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="23556150-528e-4a14-a817-450c64888f7c">
             <TableID>dbo_dimCliente</TableID>
             <ColumnID>GradoRiesgoBK</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="74d3172a-949e-490a-aeb8-c55047da62bb">
+      <ID>Genero</ID>
+      <Name>Genero</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e5f9187a-eb18-4819-a25e-aae362c761ad">
+          <DataType>WChar</DataType>
+          <DataSize>20</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="83836cbf-4e6a-4940-9c9b-fc88f4c1ad7f">
+            <TableID>dbo_dimCliente</TableID>
+            <ColumnID>Genero</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="ca76da5b-f580-4cd8-86ce-71248bfbc7e3">
+      <ID>Edad</ID>
+      <Name>Edad</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="c71a6bf3-5d90-470a-9263-295891c74bc3">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="bfeee6d3-344e-4a64-9dbf-84d548878800">
+            <TableID>dbo_dimCliente</TableID>
+            <ColumnID>Edad</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="924493b6-8034-48c2-a3c1-d2d1b80b4734">
+      <ID>Rango Edad</ID>
+      <Name>Rango Edad</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="749ed7f6-ee9d-4fe5-93cb-6badd50c79c1">
+          <DataType>WChar</DataType>
+          <DataSize>32</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="d0f037d4-57a8-485a-900b-5353c3e9af3e">
+            <TableID>dbo_dimCliente</TableID>
+            <ColumnID>RangoEdad</ColumnID>
           </Source>
         </KeyColumn>
       </KeyColumns>

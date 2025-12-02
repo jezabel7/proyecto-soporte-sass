@@ -1,4 +1,4 @@
-﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="6e2c367a-9f38-483d-9288-4618135e21cc" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="d32f0e42-012f-4725-b7df-14707cd3edf1" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
   <ID>Banco DW</ID>
   <Name>Pagos</Name>
   <CreatedTimestamp>0001-01-01T04:00:00Z</CreatedTimestamp>
@@ -8,9 +8,9 @@
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
       <Value>
         <dds xmlns="">
-          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="14" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1640" scrolltop="-17" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="20796" y="13547" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="14" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-137" scrolltop="-17" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="9927" y="14203" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
             <font>
-              <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+              <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
             </font>
             <mouseicon>
               <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
@@ -105,7 +105,7 @@
     </Annotation>
     <Annotation>
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
-      <Value>-1640</Value>
+      <Value>-137</Value>
     </Annotation>
     <Annotation>
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
@@ -127,44 +127,44 @@
   <LastProcessed>0001-01-01T04:00:00Z</LastProcessed>
   <State>Unprocessed</State>
   <Dimensions>
-    <Dimension dwd:design-time-name="3d417712-550d-41f2-b8c9-e128fa73677c">
+    <Dimension dwd:design-time-name="6d6832df-8c49-45ed-8bfd-b2d270828748">
       <ID>Dim Tiempo</ID>
       <Name>Dim Tiempo</Name>
       <DimensionID>Dim Tiempo</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="953d07e6-386a-4b21-b7a4-899379f7f88b">
+        <Attribute dwd:design-time-name="3e7746be-d20d-48b7-ab44-5aba1363cc20">
           <AttributeID>Id Tiempo</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="adde00e5-0da6-41c3-90fb-8b4dbb7752cd">
+        <Attribute dwd:design-time-name="492a0e55-3ff4-4f5d-b264-1ccbbdb1f524">
           <AttributeID>Anio</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="a127cc55-e099-4939-be04-6c36715f7ea6">
+        <Attribute dwd:design-time-name="dad66672-851b-472c-9e9a-22f8ee73e5fc">
           <AttributeID>Trimestre</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="f7830cae-3656-47fc-a34d-7e38b50cb982">
+        <Attribute dwd:design-time-name="fd081d5e-19b8-4f1e-b8c2-9605b425e0a4">
           <AttributeID>Mes</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="2218f156-4595-42fd-bb9c-9e01dde849c8">
+        <Attribute dwd:design-time-name="98cfdb14-8119-4615-8f7d-95c4df34b760">
           <AttributeID>Dia</AttributeID>
         </Attribute>
       </Attributes>
     </Dimension>
-    <Dimension dwd:design-time-name="dccdcd64-6ce8-4c8e-a2a7-02e1d89ec603">
+    <Dimension dwd:design-time-name="a86c1f63-5394-4ea1-9517-89c16b5d7cec">
       <ID>Dim Canal</ID>
       <Name>Dim Canal</Name>
       <DimensionID>Dim Canal</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="4f812bef-7224-42c5-b9c7-4337daffe12e">
+        <Attribute dwd:design-time-name="64faa981-99d5-46fd-9f96-e4c8207b1677">
           <AttributeID>Id Canal</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="b00ae9cb-3870-4abe-af46-de8fe06bbc3b">
+        <Attribute dwd:design-time-name="be1a83dc-cdc3-4012-b968-1a550fcd069b">
           <AttributeID>Nombre</AttributeID>
         </Attribute>
       </Attributes>
     </Dimension>
   </Dimensions>
   <MeasureGroups>
-    <MeasureGroup dwd:design-time-name="0e8a5b89-7ff8-4d9f-89ef-f897189b89ae">
+    <MeasureGroup dwd:design-time-name="b8e9abfa-3046-46d2-85c6-2a7666f75146">
       <ID>Fact Pagos</ID>
       <Name>Fact Pagos</Name>
       <CreatedTimestamp>0001-01-01T04:00:00Z</CreatedTimestamp>
@@ -172,25 +172,25 @@
       <LastProcessed>0001-01-01T04:00:00Z</LastProcessed>
       <State>Unprocessed</State>
       <Measures>
-        <Measure dwd:design-time-name="755a5e35-3ef6-45a6-a4e3-19cd26c50681">
+        <Measure dwd:design-time-name="c9bb085b-c077-4fb6-a785-6f673d2c8df3">
           <ID>Monto Pago</ID>
           <Name>Monto Pago</Name>
-          <Source dwd:design-time-name="52e1648e-abd8-421e-9bdb-a912f070c09a">
+          <Source dwd:design-time-name="336f7945-32ee-482c-99d2-c90a55ac38c2">
             <DataType>Double</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="81d847e9-21c3-47be-a198-d9bfe03fe280">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="e81db452-70ed-41c3-b263-1afa03729f5c">
               <TableID>dbo_factPagos</TableID>
               <ColumnID>MontoPago</ColumnID>
             </Source>
           </Source>
         </Measure>
-        <Measure dwd:design-time-name="ec8e0390-a9fc-40a9-88f6-e38e92d4a9da">
+        <Measure dwd:design-time-name="0df16d7a-6e87-4884-918a-a2e9c5a55035">
           <ID>Fact Pagos Count</ID>
           <Name>Fact Pagos Count</Name>
           <AggregateFunction>Count</AggregateFunction>
-          <Source dwd:design-time-name="7807f90e-940e-4258-94a9-017d1e2dd25e">
+          <Source dwd:design-time-name="c33bf318-da31-40a1-bc3f-4caa5dd5ed43">
             <DataType>Integer</DataType>
             <DataSize>4</DataSize>
-            <Source xsi:type="RowBinding" dwd:design-time-name="e4b7adbd-e42e-44ee-8146-9075190660d7">
+            <Source xsi:type="RowBinding" dwd:design-time-name="b3b93a1f-7e75-4112-9152-112e297daf7a">
               <TableID>dbo_factPagos</TableID>
             </Source>
           </Source>
@@ -199,16 +199,16 @@
       <StorageMode>Molap</StorageMode>
       <ProcessingMode>Regular</ProcessingMode>
       <Dimensions>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="68e5401b-a8a7-4501-b92e-9912fd5583ef">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="d6f54f10-085f-43db-89aa-8e47e674f1d7">
           <CubeDimensionID>Dim Tiempo</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="f2d534e5-f85a-463c-ab2a-15d924b7e30c">
+            <Attribute dwd:design-time-name="a8e7bfd0-7750-4f55-8626-6fdc9a282bc7">
               <AttributeID>Id Tiempo</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="7aa93dee-b4b5-4da5-bc62-9e9396a946bd">
+                <KeyColumn dwd:design-time-name="97a369ff-ce0e-4cb9-b0c9-7c56a77bd7e3">
                   <DataType>WChar</DataType>
                   <DataSize>10</DataSize>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="d98ebce6-84cd-47ef-95aa-42efcaf251c9">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="5a4da390-cf12-4dea-a753-341ecd5ca8f8">
                     <TableID>dbo_factPagos</TableID>
                     <ColumnID>idTiempo</ColumnID>
                   </Source>
@@ -218,15 +218,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="7cf6a41a-0aa3-4e0a-a7b3-151faf68cf36">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="ae9d7004-a549-4880-830e-c502c3fbd415">
           <CubeDimensionID>Dim Canal</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="a4d1dbb9-bd33-484d-9280-6a5b3e1e0725">
+            <Attribute dwd:design-time-name="161bd725-5c6b-4bd2-8f7e-d5fedde84567">
               <AttributeID>Id Canal</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="42949f7f-7362-4ba3-8cb7-115de85dcb43">
+                <KeyColumn dwd:design-time-name="27c7e6fa-816a-4cc6-9c59-2393a5c343fd">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="1f2a59cb-c9eb-4f30-a471-72aa34bc9cc5">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="cdaa8a93-c7cb-4460-b13f-30f589ede20d">
                     <TableID>dbo_factPagos</TableID>
                     <ColumnID>idCanal</ColumnID>
                   </Source>
@@ -240,11 +240,11 @@
       <Partitions />
     </MeasureGroup>
   </MeasureGroups>
-  <Source dwd:design-time-name="65de8310-de08-498d-8f27-79ef5148bcc1">
+  <Source dwd:design-time-name="2c57571e-f6ae-4ffd-a746-251a501206e8">
     <DataSourceViewID>Banco DW</DataSourceViewID>
   </Source>
   <MdxScripts>
-    <MdxScript dwd:design-time-name="9bc24402-fb06-463f-9fb8-1a3035efc442">
+    <MdxScript dwd:design-time-name="8e7f2fe9-d5d6-4f30-9971-302154fc3216">
       <ID>MdxScript</ID>
       <Name>MdxScript</Name>
       <CreatedTimestamp>0001-01-01T04:00:00Z</CreatedTimestamp>

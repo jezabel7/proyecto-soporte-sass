@@ -57,6 +57,36 @@
         </ProjectItem>
       </Dependencies>
     </ProjectItem>
+    <ProjectItem>
+      <Name>Autorizaciones_Tarjeta.cube</Name>
+      <FullPath>Autorizaciones_Tarjeta.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Autorizaciones_Tarjeta.partitions</Name>
+          <FullPath>Autorizaciones_Tarjeta.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Depositos.cube</Name>
+      <FullPath>Depositos.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Depositos.partitions</Name>
+          <FullPath>Depositos.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Reclamos.cube</Name>
+      <FullPath>Reclamos.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Reclamos.partitions</Name>
+          <FullPath>Reclamos.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
   </Cubes>
   <Dimensions>
     <ProjectItem>
@@ -91,6 +121,14 @@
       <Name>Dim Grado Riesgo.dim</Name>
       <FullPath>Dim Grado Riesgo.dim</FullPath>
     </ProjectItem>
+    <ProjectItem>
+      <Name>Dim Comercio.dim</Name>
+      <FullPath>Dim Comercio.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Dim Categoria Reclamo.dim</Name>
+      <FullPath>Dim Categoria Reclamo.dim</FullPath>
+    </ProjectItem>
   </Dimensions>
   <DataSources>
     <ProjectItem>
@@ -112,7 +150,7 @@
           <ConfigurationSetting>
             <Id>Banco DW</Id>
             <Name>Banco DW</Name>
-            <Value xsi:type="xsd:string">Provider=SQLOLEDB.1;Data Source=LAPTOP-PBFQTHNO;Integrated Security=SSPI;Initial Catalog=BancoDW</Value>
+            <Value xsi:type="xsd:string">Provider=SQLOLEDB.1;Data Source=DESKTOP-SPPCS0E\SQLDEV;Integrated Security=SSPI;Initial Catalog=BancoDW</Value>
           </ConfigurationSetting>
         </ConnectionMappings>
         <ConnectionSecurityMappings>
